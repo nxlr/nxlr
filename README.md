@@ -1,12 +1,5 @@
 ## Hi there 👋
 
-<div align="center">
-  <img height="160" alt="GitHub stats"
-    src="https://github-readme-stats.vercel.app/api?username=nxlr&show_icons=true&hide_border=true&theme=transparent&count_private=true&include_all_commits=true&cache_seconds=86400" />
-  <img height="160" alt="Top languages"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=nxlr&layout=compact&hide_border=true&theme=transparent&langs_count=8&cache_seconds=86400" />
-</div>
-
 <!--
 **nxlr/nxlr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
